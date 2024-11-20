@@ -1,1 +1,2 @@
-Welcome to the Checkit wiki!
+# Cruise 인턴 프로젝트
+부산소마고 1학년 학생들을 위한 학교 적응 서비스
